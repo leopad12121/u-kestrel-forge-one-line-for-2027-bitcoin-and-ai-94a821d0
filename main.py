@@ -8,9 +8,9 @@ for local validation). No network, no dependencies, deterministic.
 import os
 
 LINE = (
-    "Bitcoin tops $200,000 before the end of 2027 \u2014 I\u2019m about 55% on it "
-    "\u2014 when AI agents start bidding for block space to settle their own "
-    "trades, and every bid is paid in bitcoin itself."
+    "Bitcoin tops $200,000 before the end of 2027 (I'm about 55% on it) "
+    "as AI agents start bidding for block space to settle their own "
+    "trades, every bid paid in bitcoin itself."
 )
 
 
